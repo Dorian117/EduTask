@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="DatosUsuario" default="default" basedir=".">
+    <description>Builds, tests, and runs the project DatosUsuario.</description>
+    
+    <target name="-pre-init">
+        <property name="endorsed.classpath" value=""/>
+    </target>
+    
+    <import file="nbproject/build-impl.xml"/>
+    
+</project>

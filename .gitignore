@@ -1,0 +1,21 @@
+# Compiled output
+build/
+dist/
+nbproject/private/
+
+# NetBeans
+nbproject/build-impl.xml
+
+# IDE files
+*.class
+*.war
+*.ear
+*.jar
+!web/WEB-INF/lib/*.jar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
